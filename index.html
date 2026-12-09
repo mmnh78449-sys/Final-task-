@@ -1,0 +1,79 @@
+﻿<!DOCTYPF  html>
+<html> 
+<head>
+<meta charset="utf-8">
+<title> تقريرCss</title>
+<style>
+body {background - color : #f0f0f0; 
+font - family :  Arial;    line-height :  1.8; 
+            text - align :  center ;
+            margin :  20px ; } 
+
+h1 { color :  darkblue ;
+       font-size:  30px; }
+
+h2{ color :   #333;    font-size:  22px; }
+
+p { font-size:  18px;
+      line-height:  1.6; }
+
+table { margin:  auto;
+            background-color:  white; } 
+
+button { background-color:  lightblue;
+               padding:  10px;
+               margin:     5px;
+               font-size:    16px;  }
+#myDiv  {   background-color:  white;
+             padding:  15px;
+             border:     1px  solid #ccc; }
+</style>
+</head>
+<body>
+
+<h1> لغة CSS ولمسات الجمال</h1>
+<p> اسمى منة محمود</p>
+<h2> المقدمة </h2>
+<p > لغة  بتخلى شكل الصفحة احلى واسهل CSS</P>
+<h2> عرض الموضوع </h2>
+<p>هى اللغة المسؤلة عن الالوان والخطوط والتنسيق CSS
+             بتجملها CSS</p>
+<table border=' 1'>
+<tr>
+<th> اللغة </th>
+<th> بتعمل اية <th> 
+</tr>
+<tr>
+<td> html </td>
+<td> بناء الصفحه </td>
+</tr>
+<tr>
+<td> CSS </td> 
+<td> التنسيق والالوان </td>
+</tr>
+</table>
+<br>
+<div  id='myDiv'>
+<p> احب اشكر دكتورة مها لانى فعلا اتعلمت حاجات كتيرة منها ربنا يجزيها خير ويارب الي بعمله ده يكون صح </p>
+</div>
+<br>
+<button  onclick='sayhello( )'> دوس هنا لترحيب </button>
+<button  onclick='changecolor ( )'> غير الالوان </button>
+<button   onclick='showthanks( )'> رسالة شكر </button>
+<p  id='msg'></p>
+<h2> المراجع</h2>
+<ul>
+<li><a  href='https://www.w3schools.com/css'>موقع w3schools</a></li>
+<li><a  href='http://developer.mozilla.org'>موقع MDN</a></li>
+</ul>
+<script>
+function  sayhello( )  {
+                alert (' Hello') ; document . getElementById('msg') . innerHTML  =" Welcome ";}
+function changecolor ( )  { document . body . style . backgroundColor = 'pink';}
+function  showthanks ( )  { document . getElementById("msg") . innerHTML =  'Thanks Dr maha ';}
+</script>
+
+</body>
+</html>
+ 
+
